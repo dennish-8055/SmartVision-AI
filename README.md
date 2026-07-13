@@ -66,7 +66,7 @@ SmartVision-AI/
 ### Clone the repository
 
 ```bash
-git clone https://github.com/your-username/SmartVision-AI.git
+git clone https://github.com/dennish-8055/SmartVision-AI.git
 cd SmartVision-AI
 ```
 
