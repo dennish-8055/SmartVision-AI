@@ -1,0 +1,65 @@
+# ==========================
+# Python
+# ==========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+.venv/
+env/
+ENV/
+
+# Environment Variables
+.env
+
+# ==========================
+# IDEs
+# ==========================
+.vscode/
+.idea/
+
+# ==========================
+# OS Files
+# ==========================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ==========================
+# Python Build
+# ==========================
+build/
+dist/
+*.egg-info/
+
+# ==========================
+# Logs
+# ==========================
+*.log
+
+# ==========================
+# Test Cache
+# ==========================
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ==========================
+# Generated Outputs
+# ==========================
+outputs/
+
+# ==========================
+# YOLO Model Weights
+# ==========================
+yolo26n.pt
+*.pt
+*.onnx
+*.engine
+
+# ==========================
+# Jupyter
+# ==========================
+.ipynb_checkpoints/

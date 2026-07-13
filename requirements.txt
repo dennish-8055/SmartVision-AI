@@ -1,0 +1,6 @@
+# SmartVision AI - Python dependencies
+# Install with: python -m pip install -r requirements.txt
+
+ultralytics
+opencv-python
+numpy
