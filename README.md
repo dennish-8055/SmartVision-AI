@@ -121,7 +121,10 @@ yolo26n.pt
 Run the application using:
 
 ```bash
-python smartvision_ai.py
+python smartvision_ai.py --mode webcam --confidence 0.45
+python smartvision_ai.py --mode video --source videos/Test.MP4 --confidence 0.45
+python smartvision_ai.py --mode folder --source images --confidence 0.45 
+
 ```
 
 ---
@@ -157,21 +160,29 @@ webcam_analytics.csv
 
 ---
 
-# 📸 Demo
+# 📸 Screenshots
 
-Add your screenshots or GIFs here.
+### 🐾 Animal Detection
 
-Example:
+![Animal Detection](screenshots/Animal%20Detection.png)
 
-```markdown
-![Demo](assets/demo.gif)
-```
+---
 
-or
+### 🎮 Game Detection
 
-```markdown
-![Image Detection](assets/output.png)
-```
+![Game Detection](screenshots/Game%20Detection.png)
+
+---
+
+### 🎥 Video Detection
+
+![Video Detection](screenshots/Video%20Detection.jpg)
+
+---
+
+### 📹 Webcam Detection
+
+![Webcam Detection](screenshots/Webcam_Detection.jpg)
 
 ---
 
